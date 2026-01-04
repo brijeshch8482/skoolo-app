@@ -144,15 +144,6 @@ class _HomeScreenState extends State<HomeScreen> {
 
                               HomeCategoryCard(
                                 category: HomeCategory(
-                                  title: "Classwork",
-                                  icon: Icons.auto_stories,
-                                  iconBg: Colors.indigo,
-                                  onTap: () {},
-                                ),
-                              ),
-
-                              HomeCategoryCard(
-                                category: HomeCategory(
                                   title: "Attendance",
                                   icon: Icons.calendar_today,
                                   iconBg: Colors.green,
@@ -165,7 +156,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                   title: "Timetable",
                                   icon: Icons.schedule,
                                   iconBg: Colors.blueGrey,
-                                  onTap: () {},
+                                  onTap: () => AppRouter.push(RouteNames.timetable),
                                 ),
                               ),
 
@@ -175,7 +166,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                   title: "Exams",
                                   icon: Icons.assignment_turned_in,
                                   iconBg: Colors.blue,
-                                  onTap: () {},
+                                  onTap: () => AppRouter.push(RouteNames.exams),
                                 ),
                               ),
 
@@ -184,16 +175,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                   title: "Results",
                                   icon: Icons.bar_chart,
                                   iconBg: Colors.purple,
-                                  onTap: () {},
-                                ),
-                              ),
-
-                              HomeCategoryCard(
-                                category: HomeCategory(
-                                  title: "Class Test",
-                                  icon: Icons.science,
-                                  iconBg: Colors.teal,
-                                  onTap: () {},
+                                  onTap: () => AppRouter.push(RouteNames.results),
                                 ),
                               ),
 
@@ -246,35 +228,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                 ),
                               ),
 
-                              /// 💰 ADMIN
-                              HomeCategoryCard(
-                                category: HomeCategory(
-                                  title: "Fees",
-                                  icon: Icons.payments,
-                                  iconBg: Colors.greenAccent,
-                                  onTap: () {},
-                                ),
-                              ),
-
-                              HomeCategoryCard(
-                                category: HomeCategory(
-                                  title: "Library",
-                                  icon: Icons.local_library,
-                                  iconBg: Colors.deepPurpleAccent,
-                                  onTap: () {},
-                                ),
-                              ),
-
                               /// 👤 PROFILE
-                              HomeCategoryCard(
-                                category: HomeCategory(
-                                  title: "Profile",
-                                  icon: Icons.person,
-                                  iconBg: Colors.blueGrey,
-                                  onTap: () {},
-                                ),
-                              ),
-
                               HomeCategoryCard(
                                 category: HomeCategory(
                                   title: "Performance",
